@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "rsvast: Breakpoint-Normalised Antimicrobial Susceptibility Analysis"
+version: 0.1.0
+date-released: 2026-12-21
+license: MIT
+repository-code: "https://github.com/KamolDas/rsvast"
+authors:
+  - family-names: Das
+    given-names: Kamol
+    orcid: "https://orcid.org/0009-0004-2253-7527"
+    affiliation: "RSV LAB / University of Chittagong"
+    email: kamol.mbio@gmail.com
+keywords:
+  - antimicrobial susceptibility testing
+  - MIC
+  - breakpoints
+  - bioinformatics
+  - R package
+abstract: >-
+  Analyses antimicrobial susceptibility testing data on a common scale:
+  S/I/R calling, log2(MIC / susceptible breakpoint) normalisation, ANOVA with
+  Duncan's test, mixed models, ten figures and reproducibility files.
