@@ -9,10 +9,11 @@ Author: Kamol Das (RSV LAB / University of Chittagong), ORCID 0009-0004-2253-752
 ## Install
 
 ```r
+Directly download the rsvast_0.1.0.tar.gz file from Zenodo: https://doi.org/10.5281/zenodo.25504504 with the title KamolDas/rsvast: Breakpoint-Normalised Antimicrobial Susceptibility Analysis(rsvast) SKD
 # from a CRAN-style source tarball
-install.packages("rsvast_0.1.0.tar.gz", repos = NULL, type = "source")
+#install.packages("rsvast_0.1.0.tar.gz", repos = NULL, type = "source")
 # or from GitHub (after you push the package there)
-# remotes::install_github("KamolDas/rsvast")
+# remotes::install_github("KamolDas/rsvast_0.1.0")
 ```
 
 ## Use
